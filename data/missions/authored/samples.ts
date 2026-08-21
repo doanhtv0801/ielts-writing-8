@@ -1,47 +1,15 @@
 import type { Mission } from "@/types/domain";
 
 /**
- * Representative, fully-authored sample missions for phases 3-10 (product
+ * Representative, fully-authored sample missions for phases 4-10 (product
  * spec section 28, item 4: "representative sample missions for later
- * phases"). Every other mission number in these phases still exists via
- * data/missions/generated.ts and is fully practisable — these are examples
- * of the depth every mission will eventually have.
+ * phases"). Phases 1-3 (missions 001-080) are now fully authored instead —
+ * see authored/phase1-*.ts, phase2-*.ts, and phase3-*.ts. Every other
+ * mission number in phases 4-10 still exists via data/missions/generated.ts
+ * and is fully practisable — these samples are examples of the depth every
+ * mission will eventually have.
  */
 export const SAMPLE_MISSIONS: Mission[] = [
-  {
-    number: 60,
-    title: "Body Paragraph 2: The Counter-Consideration",
-    phase: 3,
-    difficulty: "advanced",
-    estimatedMinutes: 25,
-    taskType: "task2",
-    ieltsCriterion: ["task_response", "coherence_cohesion"],
-    missionType: "paragraph",
-    learningObjective: "Write a second body paragraph that anticipates and briefly addresses the opposite view before returning to your position.",
-    hasFullContent: true,
-    isPublished: true,
-    lessonContent: [
-      {
-        type: "paragraph",
-        content:
-          "At Band 7+, a strong opinion essay often shows the examiner you've considered the other side — briefly acknowledging a counter-point before explaining why your position still holds strengthens Task Response.",
-      },
-      {
-        type: "example",
-        content:
-          "\"Admittedly, mandatory service could be seen as an infringement on students' free time. However, the long-term benefit of developing empathy and civic responsibility at a formative age outweighs this short-term inconvenience.\"",
-      },
-      {
-        type: "callout",
-        content: "Keep the concession brief (one sentence) — this paragraph should still spend most of its words developing your own point, not the opposing one.",
-      },
-    ],
-    question:
-      "Write a second body paragraph for the community-service essay (Mission 030's prompt) that briefly concedes a counter-point before reinforcing your position.",
-    instructions: "Aim for 100-140 words; one concession sentence maximum.",
-    minWords: 100,
-    maxWords: 150,
-  },
   {
     number: 95,
     title: "Opinion Essay: Education Topics",
