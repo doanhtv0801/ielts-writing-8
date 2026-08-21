@@ -1,50 +1,15 @@
 import type { Mission } from "@/types/domain";
 
 /**
- * Representative, fully-authored sample missions for phases 8-10 (product
+ * Representative, fully-authored sample missions for phases 9-10 (product
  * spec section 28, item 4: "representative sample missions for later
- * phases"). Phases 1-7 (missions 001-215) are now fully authored instead —
- * see authored/phase1-*.ts through phase7-*.ts. Every other mission number
- * in phases 8-10 still exists via data/missions/generated.ts and is fully
+ * phases"). Phases 1-8 (missions 001-275) are now fully authored instead —
+ * see authored/phase1-*.ts through phase8-*.ts. Every other mission number
+ * in phases 9-10 still exists via data/missions/generated.ts and is fully
  * practisable — these samples are examples of the depth every mission will
  * eventually have.
  */
 export const SAMPLE_MISSIONS: Mission[] = [
-  {
-    number: 240,
-    title: "Line Graph: Describing Trends Precisely",
-    phase: 8,
-    difficulty: "proficient",
-    estimatedMinutes: 25,
-    taskType: "task1",
-    ieltsCriterion: ["task_achievement", "lexical_resource"],
-    missionType: "task1_report",
-    learningObjective: "Use accurate trend and rate-of-change vocabulary (rose sharply, fluctuated, plateaued) to describe a line graph.",
-    hasFullContent: true,
-    isPublished: true,
-    lessonContent: [
-      {
-        type: "paragraph",
-        content:
-          "Line graphs are graded heavily on precise trend vocabulary: not just whether a value went up or down, but how — sharply, gradually, steadily — and what happened to the rate of change over time.",
-      },
-      {
-        type: "list",
-        content: "Trend vocabulary by intensity:",
-        items: [
-          "Sharp/dramatic change: soared, plummeted, rocketed, collapsed",
-          "Steady/gradual change: rose steadily, declined gradually, edged up",
-          "No change/stability: remained stable, levelled off, plateaued",
-          "Irregular change: fluctuated, varied erratically",
-        ],
-      },
-    ],
-    question:
-      "The line graph (not shown in this preview) tracks internet usage in three countries from 2000 to 2020, with a sharp rise in Country A after 2010, a steady increase in Country B throughout, and a plateau in Country C after 2015. Write an overview paragraph (2-3 sentences) describing these three patterns.",
-    instructions: "Write the overview only — do not describe every individual year.",
-    minWords: 40,
-    maxWords: 80,
-  },
   {
     number: 290,
     title: "Process Diagram: Sequencing Language",
