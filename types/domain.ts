@@ -65,6 +65,54 @@ export interface LessonBlock {
   after?: string;
 }
 
+/**
+ * A rendered visual for a Task 1 mission's described chart/diagram, keyed by
+ * mission number in data/missions/task1-charts/. Rendered by
+ * components/features/missions/task1-chart.tsx using Recharts for line/bar/pie,
+ * and plain styled markup for table/process/map. Values are drawn directly from
+ * (or, where the mission text says "invent plausible data," a representative
+ * illustration of) the mission's question text.
+ */
+export type ChartSpec =
+  | {
+      kind: "line";
+      unit?: string;
+      categories: string[];
+      series: { name: string; values: number[] }[];
+    }
+  | {
+      kind: "bar";
+      unit?: string;
+      horizontal?: boolean;
+      categories: string[];
+      series: { name: string; values: number[] }[];
+    }
+  | {
+      kind: "pie";
+      charts: { title: string; data: { name: string; value: number }[] }[];
+    }
+  | {
+      kind: "table";
+      columns: string[];
+      rows: (string | number)[][];
+    }
+  | {
+      kind: "process";
+      stages: string[];
+    }
+  | {
+      kind: "map";
+      beforeLabel: string;
+      afterLabel: string;
+      beforeItems: string[];
+      afterItems: string[];
+    }
+  | {
+      /** Two related charts shown side by side (e.g. a bar chart + a pie chart) for "mixed chart" missions. */
+      kind: "mixed";
+      items: { label: string; chart: Exclude<ChartSpec, { kind: "mixed" }> }[];
+    };
+
 export interface Mission {
   number: number;
   title: string;

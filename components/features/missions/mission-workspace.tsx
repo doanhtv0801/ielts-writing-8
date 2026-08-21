@@ -7,10 +7,12 @@ import { WritingEditor } from "@/components/features/writing/writing-editor";
 import { EssayFeedback } from "@/components/features/feedback/essay-feedback";
 import { AttemptComparison } from "@/components/features/feedback/attempt-comparison";
 import { LessonContent } from "@/components/features/missions/lesson-content";
+import { Task1Chart } from "@/components/features/missions/task1-chart";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { submitEssayAction } from "@/lib/actions/essays";
+import { TASK1_CHART_SPECS } from "@/data/missions/task1-charts";
 import type { EssaySubmission } from "@/types/domain";
 import type { Mission } from "@/types/domain";
 
@@ -26,6 +28,7 @@ export function MissionWorkspace({
   const [rewriteMode, setRewriteMode] = React.useState(false);
 
   const latestVersion = submission?.versions[submission.versions.length - 1];
+  const chartSpec = mission.taskType === "task1" ? TASK1_CHART_SPECS[mission.number] : undefined;
 
   async function handleSubmit(content: string) {
     setSubmitting(true);
@@ -62,6 +65,8 @@ export function MissionWorkspace({
       </div>
 
       <LessonContent mission={mission} />
+
+      {chartSpec && <Task1Chart spec={chartSpec} />}
 
       {mission.question && (
         <Card>
