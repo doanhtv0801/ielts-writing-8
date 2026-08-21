@@ -1,54 +1,15 @@
 import type { Mission } from "@/types/domain";
 
 /**
- * Representative, fully-authored sample missions for phases 9-10 (product
+ * Representative, fully-authored sample missions for phase 10 (product
  * spec section 28, item 4: "representative sample missions for later
- * phases"). Phases 1-8 (missions 001-275) are now fully authored instead —
- * see authored/phase1-*.ts through phase8-*.ts. Every other mission number
- * in phases 9-10 still exists via data/missions/generated.ts and is fully
- * practisable — these samples are examples of the depth every mission will
+ * phases"). Phases 1-9 (missions 001-305) are now fully authored instead —
+ * see authored/phase1-*.ts through phase9-*.ts. Every other mission number
+ * in phase 10 still exists via data/missions/generated.ts and is fully
+ * practisable — this sample is an example of the depth every mission will
  * eventually have.
  */
 export const SAMPLE_MISSIONS: Mission[] = [
-  {
-    number: 290,
-    title: "Process Diagram: Sequencing Language",
-    phase: 9,
-    difficulty: "proficient",
-    estimatedMinutes: 25,
-    taskType: "task1",
-    ieltsCriterion: ["task_achievement", "coherence_cohesion"],
-    missionType: "task1_report",
-    learningObjective: "Sequence process steps clearly using stage-marking language, and correctly use the passive voice where the agent is unimportant.",
-    hasFullContent: true,
-    isPublished: true,
-    lessonContent: [
-      {
-        type: "paragraph",
-        content:
-          "Process descriptions are graded on clear sequencing and on using the passive voice appropriately — most manufacturing/natural processes describe what happens to a material, not who does it.",
-      },
-      {
-        type: "list",
-        content: "Sequencing language:",
-        items: [
-          "First / At the initial stage / The process begins with...",
-          "Next / Following this / Once X has occurred...",
-          "Subsequently / After this stage...",
-          "Finally / At the final stage / The process ends with...",
-        ],
-      },
-      {
-        type: "example",
-        content: "\"Once the raw material has been sorted, it is transported to the processing plant, where it is cleaned and separated into three grades.\"",
-      },
-    ],
-    question:
-      "The diagram (not shown in this preview) shows the stages of recycling glass bottles, from collection through to sorting, crushing, melting, and remoulding into new bottles. Write a description of this process using appropriate sequencing language and the passive voice.",
-    instructions: "Describe all stages in order. Aim for 150-180 words.",
-    minWords: 150,
-    maxWords: 190,
-  },
   {
     number: 340,
     title: "Full Mock Exam: Task 1 + Task 2",

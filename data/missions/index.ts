@@ -28,6 +28,9 @@ import { PHASE8_PART3 } from "@/data/missions/authored/phase8-part3";
 import { PHASE8_PART4 } from "@/data/missions/authored/phase8-part4";
 import { PHASE8_PART5 } from "@/data/missions/authored/phase8-part5";
 import { PHASE8_PART6 } from "@/data/missions/authored/phase8-part6";
+import { PHASE9_PART1 } from "@/data/missions/authored/phase9-part1";
+import { PHASE9_PART2 } from "@/data/missions/authored/phase9-part2";
+import { PHASE9_PART3 } from "@/data/missions/authored/phase9-part3";
 import { SAMPLE_MISSIONS } from "@/data/missions/authored/samples";
 
 export { MISSION_PHASES, phaseForMissionNumber } from "@/data/missions/phases";
@@ -61,6 +64,9 @@ const AUTHORED_MISSIONS: Mission[] = [
   ...PHASE8_PART4,
   ...PHASE8_PART5,
   ...PHASE8_PART6,
+  ...PHASE9_PART1,
+  ...PHASE9_PART2,
+  ...PHASE9_PART3,
   ...SAMPLE_MISSIONS,
 ];
 
