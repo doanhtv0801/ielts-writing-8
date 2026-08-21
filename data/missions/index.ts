@@ -1,0 +1,44 @@
+import type { Mission } from "@/types/domain";
+import { buildAllGeneratedMissions } from "@/data/missions/generated";
+import { PHASE1_PART1 } from "@/data/missions/authored/phase1-part1";
+import { PHASE1_PART2 } from "@/data/missions/authored/phase1-part2";
+import { PHASE1_PART3 } from "@/data/missions/authored/phase1-part3";
+import { SAMPLE_MISSIONS } from "@/data/missions/authored/samples";
+
+export { MISSION_PHASES, phaseForMissionNumber } from "@/data/missions/phases";
+
+const AUTHORED_MISSIONS: Mission[] = [
+  ...PHASE1_PART1,
+  ...PHASE1_PART2,
+  ...PHASE1_PART3,
+  ...SAMPLE_MISSIONS,
+];
+
+let cachedAll: Mission[] | null = null;
+
+/** All 365 missions, with hand-authored content overriding generated stubs. */
+export function getAllMissions(): Mission[] {
+  if (cachedAll) return cachedAll;
+
+  const generated = buildAllGeneratedMissions();
+  const authoredByNumber = new Map(AUTHORED_MISSIONS.map((m) => [m.number, m]));
+
+  cachedAll = generated.map((stub) => authoredByNumber.get(stub.number) ?? stub);
+  return cachedAll;
+}
+
+export function getMissionByNumber(number: number): Mission | undefined {
+  return getAllMissions().find((m) => m.number === number);
+}
+
+export function getMissionsByPhase(phase: number): Mission[] {
+  return getAllMissions().filter((m) => m.phase === phase);
+}
+
+export function getTotalMissionCount(): number {
+  return getAllMissions().length;
+}
+
+export function getAuthoredMissionNumbers(): number[] {
+  return AUTHORED_MISSIONS.map((m) => m.number).sort((a, b) => a - b);
+}
