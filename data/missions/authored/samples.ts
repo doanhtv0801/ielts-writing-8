@@ -1,45 +1,15 @@
 import type { Mission } from "@/types/domain";
 
 /**
- * Representative, fully-authored sample missions for phases 4-10 (product
+ * Representative, fully-authored sample missions for phases 5-10 (product
  * spec section 28, item 4: "representative sample missions for later
- * phases"). Phases 1-3 (missions 001-080) are now fully authored instead —
- * see authored/phase1-*.ts, phase2-*.ts, and phase3-*.ts. Every other
- * mission number in phases 4-10 still exists via data/missions/generated.ts
- * and is fully practisable — these samples are examples of the depth every
- * mission will eventually have.
+ * phases"). Phases 1-4 (missions 001-120) are now fully authored instead —
+ * see authored/phase1-*.ts through phase4-*.ts. Every other mission number
+ * in phases 5-10 still exists via data/missions/generated.ts and is fully
+ * practisable — these samples are examples of the depth every mission will
+ * eventually have.
  */
 export const SAMPLE_MISSIONS: Mission[] = [
-  {
-    number: 95,
-    title: "Opinion Essay: Education Topics",
-    phase: 4,
-    difficulty: "advanced",
-    estimatedMinutes: 40,
-    taskType: "task2",
-    ieltsCriterion: ["task_response", "coherence_cohesion", "lexical_resource", "grammatical_range"],
-    missionType: "full_essay",
-    learningObjective: "Write a full opinion essay on an education topic, using topic-specific vocabulary (academic performance, educational inequality).",
-    hasFullContent: true,
-    isPublished: true,
-    lessonContent: [
-      {
-        type: "paragraph",
-        content:
-          "Education is one of the most frequent IELTS Task 2 topics. This mission pairs the opinion-essay structure from Phase 4 with topic vocabulary from the Education topic bank in your Vocabulary Bank.",
-      },
-      {
-        type: "list",
-        content: "Useful vocabulary to work in naturally:",
-        items: ["academic performance", "educational inequality", "access to education", "learning outcomes", "vocational training"],
-      },
-    ],
-    question:
-      "Some people believe that standardised testing is the fairest way to measure student ability, while others believe it disadvantages certain groups of students. To what extent do you agree that standardised testing is fair?",
-    instructions: "Write a complete four-paragraph opinion essay: introduction, two body paragraphs, conclusion.",
-    minWords: 250,
-    maxWords: 320,
-  },
   {
     number: 135,
     title: "Discussion Essay: Both Views, Genuinely Explored",
