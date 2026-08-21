@@ -3,6 +3,8 @@ import { buildAllGeneratedMissions } from "@/data/missions/generated";
 import { PHASE1_PART1 } from "@/data/missions/authored/phase1-part1";
 import { PHASE1_PART2 } from "@/data/missions/authored/phase1-part2";
 import { PHASE1_PART3 } from "@/data/missions/authored/phase1-part3";
+import { PHASE2_PART1 } from "@/data/missions/authored/phase2-part1";
+import { PHASE2_PART2 } from "@/data/missions/authored/phase2-part2";
 import { SAMPLE_MISSIONS } from "@/data/missions/authored/samples";
 
 export { MISSION_PHASES, phaseForMissionNumber } from "@/data/missions/phases";
@@ -11,6 +13,8 @@ const AUTHORED_MISSIONS: Mission[] = [
   ...PHASE1_PART1,
   ...PHASE1_PART2,
   ...PHASE1_PART3,
+  ...PHASE2_PART1,
+  ...PHASE2_PART2,
   ...SAMPLE_MISSIONS,
 ];
 
