@@ -1,0 +1,271 @@
+import type { Mission } from "@/types/domain";
+
+/** Missions 136-145 — Common Topics: Work and Media, each building to a full discussion essay. */
+export const PHASE5_PART3: Mission[] = [
+  {
+    number: 136,
+    title: "Common Topics: Work — Previewing Both Views",
+    phase: 5,
+    difficulty: "advanced",
+    estimatedMinutes: 20,
+    taskType: "task2",
+    ieltsCriterion: ["task_response", "coherence_cohesion"],
+    missionType: "introduction",
+    learningObjective: "Write an introduction that previews both views on a work-related discussion prompt.",
+    hasFullContent: true,
+    isPublished: true,
+    lessonContent: [
+      {
+        type: "paragraph",
+        content:
+          "Work prompts recur constantly: remote work, automation, working hours, job security, career vs personal life. Preview both views specifically enough that a reader knows exactly what each body paragraph will argue.",
+      },
+      {
+        type: "example",
+        content:
+          "\"While some argue that a four-day working week would boost employee wellbeing and productivity, others maintain that it would place unrealistic demands on businesses that require continuous staffing.\"",
+      },
+    ],
+    question:
+      "Write an introduction (paraphrase + preview of both views) for this prompt: \"Some people believe employers should be required to offer a four-day working week. Others believe this would be impractical for most businesses. Discuss both views and give your own opinion.\"",
+    instructions: "Write a complete introduction (2-4 sentences).",
+    minWords: 30,
+    maxWords: 90,
+  },
+  {
+    number: 137,
+    title: "Common Topics: Work — Vocabulary",
+    phase: 5,
+    difficulty: "advanced",
+    estimatedMinutes: 20,
+    taskType: "task2",
+    ieltsCriterion: ["lexical_resource"],
+    missionType: "vocabulary",
+    learningObjective: "Use precise work-topic vocabulary and collocations instead of generic phrases like \"work is hard\" or \"jobs are good.\"",
+    hasFullContent: true,
+    isPublished: true,
+    lessonContent: [
+      {
+        type: "list",
+        content: "High-value work-topic vocabulary (word + natural collocation):",
+        items: [
+          "job security — \"growing anxiety over job security\"",
+          "work-life balance — \"a healthier work-life balance\"",
+          "burnout — \"a significant rise in employee burnout\"",
+          "workplace flexibility — \"greater workplace flexibility\"",
+          "productivity gains — \"measurable productivity gains\"",
+        ],
+      },
+    ],
+    question:
+      "Write two sentences about the four-day working week debate, each naturally using at least one phrase from the list above.",
+    instructions: "Write two separate sentences.",
+    minWords: 20,
+    maxWords: 60,
+  },
+  {
+    number: 138,
+    title: "Common Topics: Work — View One Paragraph",
+    phase: 5,
+    difficulty: "advanced",
+    estimatedMinutes: 20,
+    taskType: "task2",
+    ieltsCriterion: ["task_response", "coherence_cohesion"],
+    missionType: "paragraph",
+    learningObjective: "Write a fully-developed paragraph presenting the pro side of a work-related discussion topic.",
+    hasFullContent: true,
+    isPublished: true,
+    lessonContent: [
+      {
+        type: "paragraph",
+        content: "Apply Mission 137's vocabulary naturally within a genuine chained explanation, as in earlier topic blocks.",
+      },
+    ],
+    question:
+      "Write a body paragraph presenting the view that a four-day working week would improve employee wellbeing and productivity.",
+    instructions: "Aim for 100-140 words.",
+    minWords: 100,
+    maxWords: 150,
+  },
+  {
+    number: 139,
+    title: "Common Topics: Work — View Two Paragraph",
+    phase: 5,
+    difficulty: "advanced",
+    estimatedMinutes: 20,
+    taskType: "task2",
+    ieltsCriterion: ["task_response", "coherence_cohesion"],
+    missionType: "paragraph",
+    learningObjective: "Write a fully-developed paragraph presenting the opposing side of the same work-related topic, matching the first in depth.",
+    hasFullContent: true,
+    isPublished: true,
+    lessonContent: [
+      {
+        type: "paragraph",
+        content: "Match Mission 138's length and development — this is the discipline this entire phase is built around.",
+      },
+    ],
+    question:
+      "Write a body paragraph presenting the opposing view — that a four-day working week would be impractical for most businesses.",
+    instructions: "Aim for 100-140 words, matching Mission 138's length.",
+    minWords: 100,
+    maxWords: 150,
+  },
+  {
+    number: 140,
+    title: "Full Essay: Work Discussion",
+    phase: 5,
+    difficulty: "advanced",
+    estimatedMinutes: 40,
+    taskType: "task2",
+    ieltsCriterion: ["task_response", "coherence_cohesion", "lexical_resource", "grammatical_range"],
+    missionType: "full_essay",
+    learningObjective: "Write a full discussion essay on a work topic, balancing both views with topic-specific vocabulary.",
+    hasFullContent: true,
+    isPublished: true,
+    lessonContent: [
+      {
+        type: "paragraph",
+        content:
+          "This essay closes the Work block, combining Missions 136-139: a clear preview of both views, natural topic vocabulary, and matched development across both body paragraphs.",
+      },
+    ],
+    question:
+      "Some people believe employers should be required to offer a four-day working week. Others believe this would be impractical for most businesses. Discuss both views and give your own opinion.",
+    instructions: "Write a complete four-paragraph discussion essay, developing both views with roughly equal length.",
+    minWords: 250,
+    maxWords: 320,
+  },
+  {
+    number: 141,
+    title: "Common Topics: Media — Previewing Both Views",
+    phase: 5,
+    difficulty: "advanced",
+    estimatedMinutes: 20,
+    taskType: "task2",
+    ieltsCriterion: ["task_response", "coherence_cohesion"],
+    missionType: "introduction",
+    learningObjective: "Write an introduction that previews both views on a media-related discussion prompt.",
+    hasFullContent: true,
+    isPublished: true,
+    lessonContent: [
+      {
+        type: "paragraph",
+        content: "Media prompts (news, social media, advertising, streaming) reward specificity in the preview — name the actual mechanism each view relies on, not just \"good\" vs \"bad.\"",
+      },
+      {
+        type: "example",
+        content:
+          "\"Some argue that citizen journalism on social media provides valuable perspectives traditional media overlooks, while others believe it spreads unverified information that undermines public trust.\"",
+      },
+    ],
+    question:
+      "Write an introduction (paraphrase + preview of both views) for this prompt: \"Some people believe social media has made news reporting more diverse and democratic. Others believe it has made misinformation far more widespread. Discuss both views and give your own opinion.\"",
+    instructions: "Write a complete introduction (2-4 sentences).",
+    minWords: 30,
+    maxWords: 90,
+  },
+  {
+    number: 142,
+    title: "Common Topics: Media — Vocabulary",
+    phase: 5,
+    difficulty: "advanced",
+    estimatedMinutes: 20,
+    taskType: "task2",
+    ieltsCriterion: ["lexical_resource"],
+    missionType: "vocabulary",
+    learningObjective: "Use precise media-topic vocabulary and collocations instead of generic phrases like \"the news is bad these days.\"",
+    hasFullContent: true,
+    isPublished: true,
+    lessonContent: [
+      {
+        type: "list",
+        content: "High-value media-topic vocabulary (word + natural collocation):",
+        items: [
+          "misinformation — \"the rapid spread of misinformation\"",
+          "citizen journalism — \"a rise in citizen journalism\"",
+          "media literacy — \"improve public media literacy\"",
+          "echo chamber — \"trapped in an online echo chamber\"",
+          "editorial oversight — \"a lack of editorial oversight\"",
+        ],
+      },
+    ],
+    question:
+      "Write two sentences about social media's role in news, each naturally using at least one phrase from the list above.",
+    instructions: "Write two separate sentences.",
+    minWords: 20,
+    maxWords: 60,
+  },
+  {
+    number: 143,
+    title: "Common Topics: Media — View One Paragraph",
+    phase: 5,
+    difficulty: "advanced",
+    estimatedMinutes: 20,
+    taskType: "task2",
+    ieltsCriterion: ["task_response", "coherence_cohesion"],
+    missionType: "paragraph",
+    learningObjective: "Write a fully-developed paragraph presenting one side of a media-related discussion topic.",
+    hasFullContent: true,
+    isPublished: true,
+    lessonContent: [
+      {
+        type: "paragraph",
+        content: "Apply Mission 142's vocabulary naturally within a genuine chained explanation.",
+      },
+    ],
+    question:
+      "Write a body paragraph presenting the view that social media has made news reporting more diverse and democratic.",
+    instructions: "Aim for 100-140 words.",
+    minWords: 100,
+    maxWords: 150,
+  },
+  {
+    number: 144,
+    title: "Common Topics: Media — View Two Paragraph",
+    phase: 5,
+    difficulty: "advanced",
+    estimatedMinutes: 20,
+    taskType: "task2",
+    ieltsCriterion: ["task_response", "coherence_cohesion"],
+    missionType: "paragraph",
+    learningObjective: "Write a fully-developed paragraph presenting the opposing side of the same media topic, matching the first in depth.",
+    hasFullContent: true,
+    isPublished: true,
+    lessonContent: [
+      {
+        type: "paragraph",
+        content: "Match Mission 143's length and development.",
+      },
+    ],
+    question:
+      "Write a body paragraph presenting the opposing view — that social media has made misinformation far more widespread.",
+    instructions: "Aim for 100-140 words, matching Mission 143's length.",
+    minWords: 100,
+    maxWords: 150,
+  },
+  {
+    number: 145,
+    title: "Full Essay: Media Discussion",
+    phase: 5,
+    difficulty: "advanced",
+    estimatedMinutes: 40,
+    taskType: "task2",
+    ieltsCriterion: ["task_response", "coherence_cohesion", "lexical_resource", "grammatical_range"],
+    missionType: "full_essay",
+    learningObjective: "Write a full discussion essay on a media topic, balancing both views with topic-specific vocabulary.",
+    hasFullContent: true,
+    isPublished: true,
+    lessonContent: [
+      {
+        type: "paragraph",
+        content: "This essay closes the Media block, combining Missions 141-144.",
+      },
+    ],
+    question:
+      "Some people believe social media has made news reporting more diverse and democratic. Others believe it has made misinformation far more widespread. Discuss both views and give your own opinion.",
+    instructions: "Write a complete four-paragraph discussion essay, developing both views with roughly equal length.",
+    minWords: 250,
+    maxWords: 320,
+  },
+];

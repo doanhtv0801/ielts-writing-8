@@ -1,50 +1,15 @@
 import type { Mission } from "@/types/domain";
 
 /**
- * Representative, fully-authored sample missions for phases 5-10 (product
+ * Representative, fully-authored sample missions for phases 6-10 (product
  * spec section 28, item 4: "representative sample missions for later
- * phases"). Phases 1-4 (missions 001-120) are now fully authored instead —
- * see authored/phase1-*.ts through phase4-*.ts. Every other mission number
- * in phases 5-10 still exists via data/missions/generated.ts and is fully
+ * phases"). Phases 1-5 (missions 001-155) are now fully authored instead —
+ * see authored/phase1-*.ts through phase5-*.ts. Every other mission number
+ * in phases 6-10 still exists via data/missions/generated.ts and is fully
  * practisable — these samples are examples of the depth every mission will
  * eventually have.
  */
 export const SAMPLE_MISSIONS: Mission[] = [
-  {
-    number: 135,
-    title: "Discussion Essay: Both Views, Genuinely Explored",
-    phase: 5,
-    difficulty: "advanced",
-    estimatedMinutes: 40,
-    taskType: "task2",
-    ieltsCriterion: ["task_response", "coherence_cohesion"],
-    missionType: "full_essay",
-    learningObjective: "Give equal, substantive development to both sides of a discussion prompt before stating your own opinion.",
-    hasFullContent: true,
-    isPublished: true,
-    lessonContent: [
-      {
-        type: "paragraph",
-        content:
-          "The most common Task Response failure on discussion prompts is spending 80% of the essay on the view you personally agree with. Examiners expect roughly balanced development of both views, with your opinion appearing clearly (commonly in the conclusion, or flagged early and maintained).",
-      },
-      {
-        type: "list",
-        content: "A safe structure:",
-        items: [
-          "Introduction: paraphrase + preview both views + (optionally) your own opinion.",
-          "Body 1: develop view A fully, with explanation and example.",
-          "Body 2: develop view B fully, with explanation and example.",
-          "Conclusion: state/restate your own opinion, weighing the two.",
-        ],
-      },
-    ],
-    question:
-      "Some people think that the government should invest more in public transport rather than roads. Others believe road infrastructure should remain the priority. Discuss both views and give your own opinion.",
-    instructions: "Write a complete four-paragraph discussion essay, developing both views with roughly equal length.",
-    minWords: 250,
-    maxWords: 320,
-  },
   {
     number: 170,
     title: "Problem/Solution: Urban Housing Shortages",
