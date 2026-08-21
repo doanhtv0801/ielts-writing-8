@@ -1,45 +1,15 @@
 import type { Mission } from "@/types/domain";
 
 /**
- * Representative, fully-authored sample missions for phases 7-10 (product
+ * Representative, fully-authored sample missions for phases 8-10 (product
  * spec section 28, item 4: "representative sample missions for later
- * phases"). Phases 1-6 (missions 001-185) are now fully authored instead —
- * see authored/phase1-*.ts through phase6-*.ts. Every other mission number
- * in phases 7-10 still exists via data/missions/generated.ts and is fully
+ * phases"). Phases 1-7 (missions 001-215) are now fully authored instead —
+ * see authored/phase1-*.ts through phase7-*.ts. Every other mission number
+ * in phases 8-10 still exists via data/missions/generated.ts and is fully
  * practisable — these samples are examples of the depth every mission will
  * eventually have.
  */
 export const SAMPLE_MISSIONS: Mission[] = [
-  {
-    number: 200,
-    title: "Advantages/Disadvantages: Weighing, Not Just Listing",
-    phase: 7,
-    difficulty: "advanced",
-    estimatedMinutes: 40,
-    taskType: "task2",
-    ieltsCriterion: ["task_response", "coherence_cohesion"],
-    missionType: "full_essay",
-    learningObjective: "Explicitly weigh advantages against disadvantages rather than presenting an unweighted list of both.",
-    hasFullContent: true,
-    isPublished: true,
-    lessonContent: [
-      {
-        type: "paragraph",
-        content:
-          "When a prompt asks \"do the advantages outweigh the disadvantages\", it is asking for a judgement, not just a balanced list. Your conclusion (and ideally your thesis) needs to state which side wins and briefly why.",
-      },
-      {
-        type: "example",
-        content:
-          "\"While international tourism creates valuable revenue for local economies, its environmental cost — particularly in fragile ecosystems — means that, on balance, the disadvantages are becoming increasingly difficult to justify.\"",
-      },
-    ],
-    question:
-      "Tourism brings significant economic benefits to many countries, but it can also cause serious problems. Do the advantages of tourism outweigh the disadvantages?",
-    instructions: "Write a complete four-paragraph essay that reaches and justifies a clear final judgement.",
-    minWords: 250,
-    maxWords: 320,
-  },
   {
     number: 240,
     title: "Line Graph: Describing Trends Precisely",
